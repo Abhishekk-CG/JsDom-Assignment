@@ -27,10 +27,8 @@ threeb.addEventListener("click",function(){
 // 4.
 let four=document.getElementById("four");
 let paragraph=document.getElementById("paragraph");
-count=0
-four.addEventListener("keydown",function(e){
-    console.log(four)
-    count++
+four.addEventListener("input",function(e){
+    let count=four.value.length;
     paragraph.innerHTML=`Character count: ${count}`
     if(count>=40){
         paragraph.style.color="red";
